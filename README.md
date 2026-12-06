@@ -12,6 +12,7 @@ Digital Image Processing practical work and lab documentation.
 - [DIP_Lab_02: Digital Images, Pixels, Color, and Basic Transformations](DIP_Lab_02/README.md) — 6 files
 - [DIP_Lab_03: Image Enhancement and Intensity Transformations](DIP_Lab_03/README.md) — 3 files
 - [DIP_Lab_04: Geometric Transformations with Custom Inputs](DIP_Lab_04/README.md) — 24 files
+- [DIP_Lab_07: Digital Image Processing - Lab 07](DIP_Lab_07/README.md) — 1 files
 
 ## Technologies
 
